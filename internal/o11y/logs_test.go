@@ -12,7 +12,7 @@ import (
 	otelLog "go.opentelemetry.io/otel/log"
 	sdkLog "go.opentelemetry.io/otel/sdk/log"
 	"go.opentelemetry.io/otel/sdk/resource"
-	semconv "go.opentelemetry.io/otel/semconv/v1.43.0"
+	semconv "go.opentelemetry.io/otel/semconv/v1.45.0"
 
 	"github.com/slashdevops/go-rest-api-service-template/internal/config"
 	"github.com/slashdevops/go-rest-api-service-template/pkg/cslog"
