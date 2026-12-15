@@ -9,8 +9,9 @@
 # them. That does NOT help here; see the note on `total` below.
 profile: build/coverage.txt
 
-# Reported file paths will not contain this prefix.
-local-prefix: "github.com/slashdevops/go-rest-api-service-template"
+# No `local-prefix`: go-test-coverage v2.23 removed the key and refuses a
+# config that still has it. It now reports paths relative to the module by
+# itself, so the `override` paths below are still matched.
 
 threshold:
   # Minimum coverage percentage required for individual files.
