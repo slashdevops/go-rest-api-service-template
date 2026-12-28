@@ -7,12 +7,12 @@ tool go.uber.org/mock/mockgen
 require (
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/open-policy-agent/opa v1.23.3
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/slashdevops/c3e v0.0.3
 	github.com/slashdevops/httpx v0.0.5
-	github.com/slashdevops/mailer v1.3.0
+	github.com/slashdevops/mailer v1.4.0
 	github.com/slashdevops/qfv v1.2.0
 	github.com/slashdevops/ratelimiter v1.2.0
 	github.com/stretchr/testify v1.12.1
