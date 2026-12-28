@@ -85,8 +85,8 @@ github.com/jackc/pgpassfile v1.0.0 h1:/6Hmqy13Ss2zCq62VdNG8tM1wchn8zjSGOBJ6icpsI
 github.com/jackc/pgpassfile v1.0.0/go.mod h1:CEx0iS5ambNFdcRtxPj5JhEz+xB6uRky5eyVu/W2HEg=
 github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 h1:iCEnooe7UlwOQYpKFhBabPMi4aNAfoODPEFNiAnClxo=
 github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761/go.mod h1:5TJZWKEWniPve33vlWYSoGYefn3gLQRzjfDlhSJ9ZKM=
-github.com/jackc/pgx/v5 v5.13.0 h1:Hl08k64maU0nrRyVUEbwCnK6/gT0EhMrtAqBHz9/gA4=
-github.com/jackc/pgx/v5 v5.13.0/go.mod h1:u2Fi6no03HCSBYE+ZVdLxbwdu3xyi2vU+K/YNJioSds=
+github.com/jackc/pgx/v5 v5.14.0 h1:lUBykEtjruICdHLlCsSaoOwFXAlfEwW8uFVt4Dx2fCs=
+github.com/jackc/pgx/v5 v5.14.0/go.mod h1:qiaVQ70oHE0/CapxyxP581O/3zeQQt46TktA7LId0mk=
 github.com/jackc/puddle/v2 v2.2.4 h1:N6Mz6EGB9DL0bz3OEfxJ7eoOpjRHnnjpOh+G8kbLoG8=
 github.com/jackc/puddle/v2 v2.2.4/go.mod h1:vriiEXHvEE654aYKXXjOvZM39qJ0q+azkZFrfEOc3H4=
 github.com/klauspost/compress v1.21.0 h1:sGk6j2IOVftytfzKQhHFlCqk29knNsn5S4tp4k0vNGw=
@@ -148,8 +148,8 @@ github.com/slashdevops/c3e v0.0.3 h1:cXRaNVt4tAlEyfDpN/lOS/aoFFlNkkvD8f9NJAPqOSI
 github.com/slashdevops/c3e v0.0.3/go.mod h1:bQxGM+R2JiQuvaEC8ifKIlSYxvfemFboDwpM+mai4IY=
 github.com/slashdevops/httpx v0.0.5 h1:luTWEX6UvmMcG10J8CrnqsRQR6/SdeoPlHVZSCVSkyY=
 github.com/slashdevops/httpx v0.0.5/go.mod h1:xu6LscPtsKYePySTE5pC8FUcAQa9XTR4QqO6MV0KDpk=
-github.com/slashdevops/mailer v1.3.0 h1:7JK+AaCGxPpMG0A7gUncvqivNrOGimzID8FiaP/pBso=
-github.com/slashdevops/mailer v1.3.0/go.mod h1:07wQltf9+Uv2uJpfpkeDmWxq7Co3+mb0VnzdZzYuxVk=
+github.com/slashdevops/mailer v1.4.0 h1:g5ZlzbfwaotGqXlA2ATDTY5X2cNNjP5d3eS41b7XzUs=
+github.com/slashdevops/mailer v1.4.0/go.mod h1:07wQltf9+Uv2uJpfpkeDmWxq7Co3+mb0VnzdZzYuxVk=
 github.com/slashdevops/qfv v1.2.0 h1:oKYJPu4LT5WAsGXQcVr3WmgGh3zxlzJzhAT2GkCaRyw=
 github.com/slashdevops/qfv v1.2.0/go.mod h1:oynAQIotVhOl4/eS2s4KY5GaivElrVv7FGe6+Yj9+GQ=
 github.com/slashdevops/ratelimiter v1.2.0 h1:HRGr+X5Shr4SouR1N2GTSPkyM0+JhOqSGZXxArh7aAU=
